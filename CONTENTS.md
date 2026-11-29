@@ -45,3 +45,4 @@ Write $A(x)=|A\cap[1,x]|$ and $F_c(x)=A(x)(\log x)^c/\sqrt{x}$. Part (i) asks wh
 - **1052, live event.** A valuation-weighted product bound excludes a finite interval of exponents in the branch without a factor of three. [Derivation and arithmetic](results/event-step/)
 
 - **142, live event.** A finite subset-extraction reduction merged during the event. An octal digit construction shows why one of its packing estimates needs more than progression avoidance. [Merged contribution and follow-up proof](results/erdos-142/)
+- **1191(i), bounded windows.** A singleton refutes the fixed-start-range hypothesis in one upstream reduction. [Counterexample and kernel-checked proof](results/sidon/#a-counterexample-to-the-bounded-window-step-in-1191i)
